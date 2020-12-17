@@ -10,5 +10,4 @@
 |ВН (Дизайнер)|Проведение совещания с программистом [->](https://github.com/monpase007/Praktika/issues/11) |1 час|2 часа |
 |БА (Тестировщик)|Тестирование блока поста[->](https://github.com/monpase007/Praktika/issues/5)|3 часов|4 часов |
 |БА (Тестировщик)|Комментирование bug`ов для передачи программисту на исправление[->](https://github.com/monpase007/Praktika/issues/10)|1 часов|1 час 20 минут |
-|
-#### [landing page]())
+#### [landing page](https://github.com/monpase007/Praktika)
